@@ -38,7 +38,7 @@ food-delivery-analytics/
 ├── dashboard/
 │   ├── delivery_performance.pbix        # Interactive Power BI report file
 │   └── screenshots/
-│       └── food_delivery_dashboard.png  # High-resolution dashboard preview
+│       └── food_delivery_dashboard.pdf  # High-resolution dashboard preview
 └── README.md                            # Project documentation & business recommendations
 ```
 
